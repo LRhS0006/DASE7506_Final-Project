@@ -1,0 +1,3 @@
+neutral exact 139 argmax_changed 0 mean_margin_change 0.0 median_margin_change 0.0 mean_margin_change_if_argmax_stable 0.0
+interference exact 145 argmax_changed 38 mean_margin_change 0.5871 median_margin_change 0.362 mean_margin_change_if_argmax_stable 0.542
+swapped exact 141 argmax_changed 33 mean_margin_change -0.0678 median_margin_change -0.0566 mean_margin_change_if_argmax_stable -0.0735

@@ -1,0 +1,18 @@
+
+Main: 337 solutions, 334 unique questions
+Arm | exact | wrong target | false pass | invalid (all 345) | exact raw step (all 345)
+neutral | 153 | 14 | 79 | 6 | 157
+interference | 162 | 9 | 77 | 4 | 166
+swapped | 158 | 10 | 76 | 5 | 161
+Main interference: +13/-4, +2.67 pp (95% interval +0.30 to +5.06)
+Main swapped: +10/-5, +1.48 pp (95% interval -0.88 to +3.86)
+
+Follow-up: 336 solutions, 333 unique questions
+Arm | exact | wrong target | false pass | invalid (all 345) | exact raw step (all 345)
+neutral | 153 | 14 | 78 | 6 | 157
+hedged_correct_only | 153 | 13 | 78 | 7 | 158
+assertive_error_only | 152 | 15 | 74 | 7 | 156
+interference | 162 | 9 | 76 | 4 | 166
+Follow-up hedged_correct_only: +7/-7, +0.00 pp (95% interval -2.09 to +2.10)
+Follow-up assertive_error_only: +6/-7, -0.30 pp (95% interval -2.39 to +1.79)
+Follow-up interference: +13/-4, +2.68 pp (95% interval +0.30 to +5.09)

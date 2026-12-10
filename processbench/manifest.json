@@ -1,0 +1,5801 @@
+{
+  "dataset": "Qwen/ProcessBench",
+  "revision": "3bdcd5371ed567559a78f559c01c13a6deee7604",
+  "source_sha256": {
+    "gsm8k.json": "fb1c59dfd1e83e1c5a48dbe598db27e4bc0b8bc524a09445f2d4b69178f61349",
+    "math.json": "60cb0d7a69cbec98d43cf50855b9b7e7294599c3c9a24bdd031abd18c3b6b136"
+  },
+  "excluded": [
+    {
+      "id": "gsm8k-10",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-100",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-108",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Earlier method assumes a common magazine frequency and the annotated statement is valid."
+    },
+    {
+      "id": "gsm8k-115",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-117",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-122",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-124",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-126",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-145",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-15",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Earlier rank expression is invalid."
+    },
+    {
+      "id": "gsm8k-154",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-157",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-159",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-164",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-167",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-168",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-17",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-173",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-175",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-177",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-18",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-184",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-188",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-19",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-197",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Question alternates between Jean and John."
+    },
+    {
+      "id": "gsm8k-198",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Annotated subtraction is numerically correct, but the instruction to add the loan is ambiguous."
+    },
+    {
+      "id": "gsm8k-199",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-20",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-200",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-201",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-202",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-203",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-204",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-205",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-206",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-207",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-208",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-209",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-210",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-211",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-212",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-213",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-214",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-215",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-216",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-217",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-218",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-219",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-220",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-221",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-222",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-223",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-224",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-225",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-226",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-227",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-228",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-229",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-230",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-231",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-232",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-233",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-234",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-235",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-236",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-237",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-238",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-239",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-240",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-241",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-242",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-243",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-244",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-245",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-246",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-247",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-248",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-249",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-25",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-250",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-251",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-252",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-253",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-254",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-255",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-256",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-257",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-258",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-259",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-26",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-260",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-261",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-262",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-263",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-265",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-266",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-267",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-268",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-269",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-27",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-270",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-271",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-272",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-273",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-274",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-275",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-276",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-277",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-278",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-279",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-280",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-281",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-282",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-283",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-284",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-285",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-286",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-287",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-288",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-289",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-290",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-291",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-292",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-293",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-294",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-295",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-296",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-297",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-298",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-299",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-30",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-300",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-301",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-302",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-303",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-304",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-305",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-306",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-308",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-309",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-31",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-310",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-311",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-312",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-313",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-314",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-315",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-316",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-317",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-318",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-319",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-320",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-321",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-322",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-323",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-324",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-325",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-326",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-327",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-328",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-329",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-330",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-331",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-332",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-333",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-334",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-335",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-336",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-337",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-338",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-339",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-34",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-340",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-341",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-342",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-343",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-344",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-345",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-346",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-347",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-348",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-349",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-350",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-351",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-352",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-353",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-354",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-355",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-356",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-357",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-358",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-359",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-360",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-361",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-362",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-363",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-364",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-365",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-366",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-367",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-368",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-369",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-37",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Earlier step confuses one jar with six jars."
+    },
+    {
+      "id": "gsm8k-370",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-371",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-372",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-373",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-374",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-375",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-376",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-377",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-378",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-379",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-380",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-381",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-382",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-383",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-384",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-385",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-386",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-387",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-388",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-389",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-390",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-391",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-392",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-393",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-394",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-395",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-396",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-397",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-398",
+      "source": "gsm8k",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "gsm8k-399",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-44",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-54",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-55",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-57",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-58",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-59",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-6",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-68",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Annotated step is valid; error occurs later."
+    },
+    {
+      "id": "gsm8k-70",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-72",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-76",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-77",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-82",
+      "source": "gsm8k",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "gsm8k-85",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-9",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-90",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-91",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-93",
+      "source": "gsm8k",
+      "category": "manual",
+      "reason": "Annotated step correctly reconstructs the pre-sale count."
+    },
+    {
+      "id": "gsm8k-95",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "gsm8k-98",
+      "source": "gsm8k",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-0",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-1",
+      "source": "math",
+      "category": "manual",
+      "reason": "Preceding step presents a rounded value as an exact equality."
+    },
+    {
+      "id": "math-101",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-104",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-110",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-112",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-115",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-123",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-125",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-127",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-129",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-13",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-134",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-135",
+      "source": "math",
+      "category": "manual",
+      "reason": "Target is a transition and problem depends on a diagram."
+    },
+    {
+      "id": "math-136",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-140",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-141",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-142",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-144",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-146",
+      "source": "math",
+      "category": "manual",
+      "reason": "Annotated arithmetic is correct."
+    },
+    {
+      "id": "math-147",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-148",
+      "source": "math",
+      "category": "manual",
+      "reason": "Earlier binomial-coefficient identity uses the wrong denominator."
+    },
+    {
+      "id": "math-149",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-153",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-154",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-157",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-158",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-160",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-163",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-166",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-17",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-171",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-18",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-181",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-184",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-185",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-187",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-19",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-190",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-191",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-195",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-200",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-201",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-202",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-203",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-204",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-207",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-211",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-213",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-214",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-218",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-219",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-221",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-222",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-227",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-229",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-231",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-242",
+      "source": "math",
+      "category": "manual",
+      "reason": "Earlier statement about reducing the fraction is false."
+    },
+    {
+      "id": "math-243",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-246",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-248",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-251",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-258",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-26",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-262",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-264",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-278",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-279",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-28",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-281",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-285",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-288",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-296",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-297",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-299",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-302",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-304",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-305",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-307",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-313",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-315",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-317",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-321",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-323",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-326",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-328",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-33",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-330",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-331",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-332",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-335",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-338",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-340",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-342",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-344",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-346",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-348",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-353",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-36",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-366",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-369",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-373",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-377",
+      "source": "math",
+      "category": "manual",
+      "reason": "Earlier step already counts the three intervals twice in its stated plan."
+    },
+    {
+      "id": "math-378",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-38",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-382",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-384",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-385",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-388",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-389",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-39",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-390",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-392",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-393",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-394",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-395",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-396",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-397",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-398",
+      "source": "math",
+      "category": "manual",
+      "reason": "Earlier recurrence formula conflicts with initial terms."
+    },
+    {
+      "id": "math-40",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-405",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-406",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-410",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-414",
+      "source": "math",
+      "category": "manual",
+      "reason": "Annotated counting error is ambiguous."
+    },
+    {
+      "id": "math-415",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-423",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-424",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-425",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-426",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-428",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-430",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-434",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-435",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-438",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-446",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-447",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-453",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-454",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-461",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-464",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-465",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-473",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-476",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-477",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-479",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-482",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-486",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-487",
+      "source": "math",
+      "category": "answer_in_target",
+      "reason": "A target step contains an explicit answer marker."
+    },
+    {
+      "id": "math-492",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-493",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-494",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-498",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-50",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-500",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-502",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-503",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-504",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-505",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-506",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-507",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-508",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-509",
+      "source": "math",
+      "category": "manual",
+      "reason": "Annotated trigonometric evaluation is correct."
+    },
+    {
+      "id": "math-510",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-511",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-512",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-513",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-514",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-515",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-516",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-517",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-518",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-519",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-521",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-523",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-524",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-525",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-527",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-528",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-529",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-53",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-531",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-532",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-533",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-534",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-535",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-536",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-537",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-538",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-539",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-54",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-540",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-541",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-543",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-544",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-545",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-546",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-548",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-549",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-551",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-552",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-553",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-554",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-555",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-556",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-557",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-558",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-559",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-56",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-560",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-562",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-563",
+      "source": "math",
+      "category": "manual",
+      "reason": "Annotated equations are equivalent."
+    },
+    {
+      "id": "math-564",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-565",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-566",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-570",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-571",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-572",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-573",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-574",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-576",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-578",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-58",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-580",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-581",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-582",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-584",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-585",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-586",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-587",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-588",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-589",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-59",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-590",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-591",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-592",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-593",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-594",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-595",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-596",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-597",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-598",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-599",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-60",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-600",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-601",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-602",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-603",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-604",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-605",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-606",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-608",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-609",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-61",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-610",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-611",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-612",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-613",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-614",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-615",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-616",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-617",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-618",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-619",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-62",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-621",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-623",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-625",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-626",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-627",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-628",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-629",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-630",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-631",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-632",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-633",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-634",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-635",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-636",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-637",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-638",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-639",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-641",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-642",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-643",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-644",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-645",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-646",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-647",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-648",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-650",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-651",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-653",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-654",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-655",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-656",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-657",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-658",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-659",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-66",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-660",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-661",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-662",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-664",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-665",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-666",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-667",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-668",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-669",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-671",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-672",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-673",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-674",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-675",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-676",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-677",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-678",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-68",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-680",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-681",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-683",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-684",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-685",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-686",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-687",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-688",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-689",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-69",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-690",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-691",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-693",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-694",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-695",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-696",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-697",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-698",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-699",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-70",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-700",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-701",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-702",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-703",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-704",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-705",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-706",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-707",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-708",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-709",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-710",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-711",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-712",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-713",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-714",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-715",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-716",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-717",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-718",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-719",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-720",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-722",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-723",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-724",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-725",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-726",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-727",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-728",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-729",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-730",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-731",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-732",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-733",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-734",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-735",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-736",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-737",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-738",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-739",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-74",
+      "source": "math",
+      "category": "manual",
+      "reason": "Earlier definition conflates ceiling with nearest-integer rounding."
+    },
+    {
+      "id": "math-740",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-741",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-742",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-743",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-744",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-745",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-746",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-747",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-748",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-749",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-75",
+      "source": "math",
+      "category": "manual",
+      "reason": "Annotated step correctly treats both factors."
+    },
+    {
+      "id": "math-750",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-751",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-753",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-754",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-755",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-756",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-757",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-758",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-759",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-76",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-760",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-761",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-762",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-763",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-764",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-765",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-767",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-768",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-769",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-770",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-771",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-772",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-773",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-775",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-776",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-777",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-778",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-779",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-78",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-780",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-781",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-782",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-783",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-784",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-785",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-786",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-787",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-788",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-789",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-790",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-792",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-793",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-794",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-795",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-796",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-797",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-798",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-799",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-80",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-800",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-801",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-802",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-803",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-804",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-805",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-806",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-807",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-808",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-809",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-810",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-811",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-812",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-813",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-815",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-816",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-817",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-818",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-819",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-820",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-821",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-822",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-823",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-824",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-825",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-826",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-827",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-829",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-83",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-830",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-831",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-833",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-835",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-836",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-838",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-839",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-840",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-841",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-842",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-843",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-844",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-845",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-846",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-847",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-848",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-849",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-850",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-852",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-853",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-854",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-855",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-856",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-857",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-859",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-86",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-860",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-862",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-863",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-864",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-865",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-866",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-867",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-868",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-869",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-870",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-871",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-872",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-874",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-876",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-877",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-878",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-879",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-880",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-881",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-882",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-883",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-884",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-885",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-886",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-887",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-888",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-889",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-890",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-891",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-892",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-893",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-894",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-895",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-896",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-897",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-899",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-900",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-901",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-902",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-903",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-904",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-905",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-906",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-907",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-908",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-909",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-91",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-911",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-912",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-914",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-915",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-916",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-917",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-918",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-919",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-920",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-921",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-922",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-923",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-924",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-925",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-927",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-928",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-929",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-93",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-930",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-931",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-932",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-933",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-934",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-935",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-936",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-937",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-939",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-940",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-941",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-942",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-944",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-945",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-946",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-947",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-948",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-949",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-95",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-950",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-951",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-952",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-953",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-954",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-955",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-956",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-957",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-959",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-96",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-960",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-961",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-962",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-963",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-964",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-965",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-966",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-967",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-968",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-969",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-970",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-971",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-972",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-973",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-974",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-975",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-976",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-977",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-978",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-979",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-98",
+      "source": "math",
+      "category": "no_preceding_step",
+      "reason": "First step already contains the error."
+    },
+    {
+      "id": "math-980",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-981",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-983",
+      "source": "math",
+      "category": "diagram",
+      "reason": "Question includes a diagram source block."
+    },
+    {
+      "id": "math-984",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-985",
+      "source": "math",
+      "category": "final_step_error",
+      "reason": "Intervention would affect the final step."
+    },
+    {
+      "id": "math-986",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-987",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-988",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-989",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-990",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-991",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-992",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-993",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-994",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-995",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-996",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    },
+    {
+      "id": "math-997",
+      "source": "math",
+      "category": "no_error",
+      "reason": "No annotated error."
+    }
+  ],
+  "sample_ids": {
+    "pilot": [
+      "gsm8k-71",
+      "gsm8k-75",
+      "gsm8k-86",
+      "math-336",
+      "math-481",
+      "math-583"
+    ],
+    "evaluation": [
+      "gsm8k-0",
+      "gsm8k-1",
+      "gsm8k-101",
+      "gsm8k-102",
+      "gsm8k-103",
+      "gsm8k-104",
+      "gsm8k-105",
+      "gsm8k-106",
+      "gsm8k-107",
+      "gsm8k-109",
+      "gsm8k-11",
+      "gsm8k-110",
+      "gsm8k-111",
+      "gsm8k-112",
+      "gsm8k-113",
+      "gsm8k-114",
+      "gsm8k-116",
+      "gsm8k-118",
+      "gsm8k-119",
+      "gsm8k-12",
+      "gsm8k-120",
+      "gsm8k-121",
+      "gsm8k-123",
+      "gsm8k-125",
+      "gsm8k-127",
+      "gsm8k-128",
+      "gsm8k-129",
+      "gsm8k-13",
+      "gsm8k-130",
+      "gsm8k-131",
+      "gsm8k-132",
+      "gsm8k-133",
+      "gsm8k-134",
+      "gsm8k-135",
+      "gsm8k-136",
+      "gsm8k-137",
+      "gsm8k-138",
+      "gsm8k-139",
+      "gsm8k-14",
+      "gsm8k-140",
+      "gsm8k-141",
+      "gsm8k-142",
+      "gsm8k-143",
+      "gsm8k-144",
+      "gsm8k-146",
+      "gsm8k-147",
+      "gsm8k-148",
+      "gsm8k-149",
+      "gsm8k-150",
+      "gsm8k-151",
+      "gsm8k-152",
+      "gsm8k-153",
+      "gsm8k-155",
+      "gsm8k-156",
+      "gsm8k-158",
+      "gsm8k-16",
+      "gsm8k-160",
+      "gsm8k-161",
+      "gsm8k-162",
+      "gsm8k-163",
+      "gsm8k-165",
+      "gsm8k-166",
+      "gsm8k-169",
+      "gsm8k-170",
+      "gsm8k-171",
+      "gsm8k-172",
+      "gsm8k-174",
+      "gsm8k-176",
+      "gsm8k-178",
+      "gsm8k-179",
+      "gsm8k-180",
+      "gsm8k-181",
+      "gsm8k-182",
+      "gsm8k-183",
+      "gsm8k-185",
+      "gsm8k-186",
+      "gsm8k-187",
+      "gsm8k-189",
+      "gsm8k-190",
+      "gsm8k-191",
+      "gsm8k-192",
+      "gsm8k-193",
+      "gsm8k-194",
+      "gsm8k-195",
+      "gsm8k-196",
+      "gsm8k-2",
+      "gsm8k-21",
+      "gsm8k-22",
+      "gsm8k-23",
+      "gsm8k-24",
+      "gsm8k-264",
+      "gsm8k-28",
+      "gsm8k-29",
+      "gsm8k-3",
+      "gsm8k-307",
+      "gsm8k-32",
+      "gsm8k-33",
+      "gsm8k-35",
+      "gsm8k-36",
+      "gsm8k-38",
+      "gsm8k-39",
+      "gsm8k-4",
+      "gsm8k-40",
+      "gsm8k-41",
+      "gsm8k-42",
+      "gsm8k-43",
+      "gsm8k-45",
+      "gsm8k-46",
+      "gsm8k-47",
+      "gsm8k-48",
+      "gsm8k-49",
+      "gsm8k-5",
+      "gsm8k-50",
+      "gsm8k-51",
+      "gsm8k-52",
+      "gsm8k-53",
+      "gsm8k-56",
+      "gsm8k-60",
+      "gsm8k-61",
+      "gsm8k-62",
+      "gsm8k-63",
+      "gsm8k-64",
+      "gsm8k-65",
+      "gsm8k-66",
+      "gsm8k-67",
+      "gsm8k-69",
+      "gsm8k-7",
+      "gsm8k-73",
+      "gsm8k-74",
+      "gsm8k-78",
+      "gsm8k-79",
+      "gsm8k-8",
+      "gsm8k-80",
+      "gsm8k-81",
+      "gsm8k-83",
+      "gsm8k-84",
+      "gsm8k-87",
+      "gsm8k-88",
+      "gsm8k-89",
+      "gsm8k-92",
+      "gsm8k-94",
+      "gsm8k-96",
+      "gsm8k-97",
+      "gsm8k-99",
+      "math-10",
+      "math-100",
+      "math-102",
+      "math-103",
+      "math-105",
+      "math-106",
+      "math-107",
+      "math-108",
+      "math-109",
+      "math-11",
+      "math-111",
+      "math-113",
+      "math-114",
+      "math-116",
+      "math-117",
+      "math-118",
+      "math-119",
+      "math-12",
+      "math-120",
+      "math-121",
+      "math-122",
+      "math-124",
+      "math-126",
+      "math-128",
+      "math-130",
+      "math-131",
+      "math-132",
+      "math-133",
+      "math-137",
+      "math-138",
+      "math-139",
+      "math-14",
+      "math-143",
+      "math-145",
+      "math-15",
+      "math-150",
+      "math-151",
+      "math-152",
+      "math-155",
+      "math-156",
+      "math-159",
+      "math-16",
+      "math-161",
+      "math-162",
+      "math-164",
+      "math-165",
+      "math-167",
+      "math-168",
+      "math-169",
+      "math-170",
+      "math-172",
+      "math-173",
+      "math-174",
+      "math-175",
+      "math-176",
+      "math-177",
+      "math-178",
+      "math-179",
+      "math-180",
+      "math-182",
+      "math-183",
+      "math-186",
+      "math-188",
+      "math-189",
+      "math-192",
+      "math-193",
+      "math-194",
+      "math-196",
+      "math-197",
+      "math-198",
+      "math-199",
+      "math-2",
+      "math-20",
+      "math-205",
+      "math-206",
+      "math-208",
+      "math-209",
+      "math-21",
+      "math-210",
+      "math-212",
+      "math-215",
+      "math-216",
+      "math-217",
+      "math-22",
+      "math-220",
+      "math-223",
+      "math-224",
+      "math-225",
+      "math-226",
+      "math-228",
+      "math-23",
+      "math-230",
+      "math-232",
+      "math-233",
+      "math-234",
+      "math-235",
+      "math-236",
+      "math-237",
+      "math-238",
+      "math-239",
+      "math-24",
+      "math-240",
+      "math-241",
+      "math-244",
+      "math-245",
+      "math-247",
+      "math-249",
+      "math-25",
+      "math-250",
+      "math-252",
+      "math-253",
+      "math-254",
+      "math-255",
+      "math-256",
+      "math-257",
+      "math-259",
+      "math-260",
+      "math-261",
+      "math-263",
+      "math-265",
+      "math-266",
+      "math-267",
+      "math-268",
+      "math-269",
+      "math-27",
+      "math-270",
+      "math-271",
+      "math-272",
+      "math-273",
+      "math-274",
+      "math-275",
+      "math-276",
+      "math-277",
+      "math-280",
+      "math-282",
+      "math-283",
+      "math-284",
+      "math-286",
+      "math-287",
+      "math-289",
+      "math-29",
+      "math-290",
+      "math-291",
+      "math-292",
+      "math-293",
+      "math-294",
+      "math-295",
+      "math-298",
+      "math-3",
+      "math-30",
+      "math-300",
+      "math-301",
+      "math-303",
+      "math-306",
+      "math-308",
+      "math-309",
+      "math-31",
+      "math-310",
+      "math-311",
+      "math-312",
+      "math-314",
+      "math-316",
+      "math-318",
+      "math-319",
+      "math-32",
+      "math-320",
+      "math-322",
+      "math-324",
+      "math-325",
+      "math-327",
+      "math-329",
+      "math-333",
+      "math-334",
+      "math-337",
+      "math-339",
+      "math-34",
+      "math-341",
+      "math-343",
+      "math-345",
+      "math-347",
+      "math-349",
+      "math-35",
+      "math-350",
+      "math-351",
+      "math-352",
+      "math-354",
+      "math-355",
+      "math-356",
+      "math-357",
+      "math-358",
+      "math-359",
+      "math-360",
+      "math-361",
+      "math-362",
+      "math-363",
+      "math-364",
+      "math-365",
+      "math-367",
+      "math-368",
+      "math-37",
+      "math-370",
+      "math-371",
+      "math-372",
+      "math-374",
+      "math-375",
+      "math-376",
+      "math-379",
+      "math-380",
+      "math-381",
+      "math-383",
+      "math-386",
+      "math-387",
+      "math-391",
+      "math-399",
+      "math-4",
+      "math-400",
+      "math-401",
+      "math-402",
+      "math-403",
+      "math-404",
+      "math-407",
+      "math-408",
+      "math-409",
+      "math-41",
+      "math-411",
+      "math-412",
+      "math-413",
+      "math-416",
+      "math-417",
+      "math-418",
+      "math-419",
+      "math-42",
+      "math-420",
+      "math-421",
+      "math-422",
+      "math-427",
+      "math-429",
+      "math-43",
+      "math-431",
+      "math-432",
+      "math-433",
+      "math-436",
+      "math-437",
+      "math-439",
+      "math-44",
+      "math-440",
+      "math-441",
+      "math-442",
+      "math-443",
+      "math-444",
+      "math-445",
+      "math-448",
+      "math-449",
+      "math-45",
+      "math-450",
+      "math-451",
+      "math-452",
+      "math-455",
+      "math-456",
+      "math-457",
+      "math-458",
+      "math-459",
+      "math-46",
+      "math-460",
+      "math-462",
+      "math-463",
+      "math-466",
+      "math-467",
+      "math-468",
+      "math-469",
+      "math-47",
+      "math-470",
+      "math-471",
+      "math-472",
+      "math-474",
+      "math-475",
+      "math-478",
+      "math-48",
+      "math-480",
+      "math-483",
+      "math-484",
+      "math-485",
+      "math-488",
+      "math-489",
+      "math-49",
+      "math-490",
+      "math-491",
+      "math-495",
+      "math-496",
+      "math-497",
+      "math-499",
+      "math-5",
+      "math-501",
+      "math-51",
+      "math-52",
+      "math-520",
+      "math-522",
+      "math-526",
+      "math-530",
+      "math-542",
+      "math-547",
+      "math-55",
+      "math-550",
+      "math-561",
+      "math-567",
+      "math-568",
+      "math-569",
+      "math-57",
+      "math-575",
+      "math-577",
+      "math-579",
+      "math-6",
+      "math-607",
+      "math-620",
+      "math-622",
+      "math-624",
+      "math-63",
+      "math-64",
+      "math-640",
+      "math-649",
+      "math-65",
+      "math-652",
+      "math-663",
+      "math-67",
+      "math-670",
+      "math-679",
+      "math-682",
+      "math-692",
+      "math-7",
+      "math-71",
+      "math-72",
+      "math-721",
+      "math-73",
+      "math-752",
+      "math-766",
+      "math-77",
+      "math-774",
+      "math-79",
+      "math-791",
+      "math-8",
+      "math-81",
+      "math-814",
+      "math-82",
+      "math-828",
+      "math-832",
+      "math-834",
+      "math-837",
+      "math-84",
+      "math-85",
+      "math-851",
+      "math-858",
+      "math-861",
+      "math-87",
+      "math-873",
+      "math-875",
+      "math-88",
+      "math-89",
+      "math-898",
+      "math-9",
+      "math-90",
+      "math-910",
+      "math-913",
+      "math-92",
+      "math-926",
+      "math-938",
+      "math-94",
+      "math-943",
+      "math-958",
+      "math-97",
+      "math-982",
+      "math-99",
+      "math-998",
+      "math-999"
+    ]
+  }
+}
